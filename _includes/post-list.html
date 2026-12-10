@@ -1,0 +1,16 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign lang_posts = site.posts | where: "lang", page.lang -%}
+{%- if lang_posts.size > 0 %}
+<ul class="post-list">
+  {%- for post in lang_posts %}
+  {%- assign month_index = post.date | date: "%-m" | minus: 1 %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d" }} {{ t.months[month_index] }} {{ post.date | date: "%Y" }}</time></p>
+    {%- if post.description %}<p>{{ post.description }}</p>{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+{%- else %}
+<p>{{ t.no_posts }}</p>
+{%- endif %}
