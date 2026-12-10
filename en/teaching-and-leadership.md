@@ -1,0 +1,26 @@
+---
+title: Teaching & leadership
+ref: teaching
+permalink: /en/teaching-and-leadership/
+description: Teaching and student leadership experience of Marcelo Benítez Márquez.
+---
+## Teaching
+
+- **Outstanding Teaching Assistant Award 2025**, University of Chile.
+- Member of the teaching team for the **Strategic Management** course (Dirección Estratégica), with Professor Claudio Pizarro.
+
+{% comment %}[COMPLETAR: years and other courses as teaching assistant]{% endcomment %}
+
+## Leadership
+
+### Beauchef Consulting Club
+
+<p class="meta">Co-founder and Director (2025–2026) · External Director (2026–present)</p>
+
+I co-founded and led a consulting club of more than 30 students. I supervised three pro bono consulting projects and built relationships with leading consulting firms. In 2025 we placed second in the BCG Case Competition.
+
+### Team lead in an academic consulting project
+
+<p class="meta">Department of Industrial Engineering, University of Chile · 2024</p>
+
+I led a team of three in diagnosing absenteeism and productivity at a fast food chain. Details are in [Projects]({{ '/en/projects/' | relative_url }}).
