@@ -34,8 +34,9 @@ Advisor: Marcelo Olivares Acuña · Committee: Rafael Epstein Numhauser and Cris
 
 ### Data science applied to electoral districts
 
-<p class="meta">Department of Industrial Engineering, University of Chile · 2023</p>
+<p class="meta">Department of Industrial Engineering, University of Chile · 2023<br>
+Supervised by Professor Charles Thraves (Assistant Professor, University of Chile; Ph.D. in Operations Research, MIT)</p>
 
 I contributed to a data science project that applied deep learning techniques to study electoral district manipulation (gerrymandering), identifying voting patterns and distributions across Chile's municipalities.
 
-{% comment %}[COMPLETAR: principal investigator and link to publication, if any]{% endcomment %}
+{% comment %}[COMPLETAR: link to publication, if any]{% endcomment %}

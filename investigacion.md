@@ -34,8 +34,9 @@ Profesor guía: Marcelo Olivares Acuña · Comisión: Rafael Epstein Numhauser y
 
 ### Ciencia de datos aplicada a distritos electorales
 
-<p class="meta">Departamento de Ingeniería Industrial, Universidad de Chile · 2023</p>
+<p class="meta">Departamento de Ingeniería Industrial, Universidad de Chile · 2023<br>
+Guiado por el profesor Charles Thraves (Profesor Asistente, Universidad de Chile; Ph.D. in Operations Research, MIT)</p>
 
 Contribuí a un proyecto de ciencia de datos que aplicó técnicas de *deep learning* para estudiar fenómenos de manipulación de distritos electorales, identificando patrones y distribuciones de votación en las comunas de Chile.
 
-{% comment %}[COMPLETAR: investigador responsable del proyecto y enlace a publicación, si existe]{% endcomment %}
+{% comment %}[COMPLETAR: enlace a publicación, si existe]{% endcomment %}
