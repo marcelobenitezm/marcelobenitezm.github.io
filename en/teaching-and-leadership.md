@@ -6,10 +6,24 @@ description: Teaching and student leadership experience of Marcelo Benítez Már
 ---
 ## Teaching
 
-- **Outstanding Teaching Assistant Award 2025**, University of Chile.
-- Member of the teaching team for the **Strategic Management** course (Dirección Estratégica), with Professor Claudio Pizarro.
+**Outstanding Teaching Assistant Award 2025**, University of Chile.
 
-{% comment %}[COMPLETAR: years and other courses as teaching assistant]{% endcomment %}
+### Teaching assistant
+
+<p class="meta">University of Chile · 2024–2025</p>
+
+- Probability
+- Modeling and Optimization
+- Macroeconomics
+
+### Project tutor
+
+<p class="meta">University of Chile · 2024–2025</p>
+
+In these courses, students carry out projects with real organizations. As a tutor, I supervised and assessed those projects.
+
+- Organizational Behavior
+- Strategic Management, on Professor Claudio Pizarro's teaching team
 
 ## Leadership
 

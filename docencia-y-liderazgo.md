@@ -6,10 +6,24 @@ description: Experiencia docente y de liderazgo estudiantil de Marcelo Benítez 
 ---
 ## Docencia
 
-- **Premio Ayudante Docente Destacado 2025**, Universidad de Chile.
-- Integrante del equipo docente del curso **Dirección Estratégica**, con el profesor Claudio Pizarro.
+**Premio Ayudante Docente Destacado 2025**, Universidad de Chile.
 
-{% comment %}[COMPLETAR: años y otros cursos como ayudante]{% endcomment %}
+### Ayudante
+
+<p class="meta">Universidad de Chile · 2024–2025</p>
+
+- Probabilidades
+- Modelamiento y Optimización
+- Macroeconomía
+
+### Tutor de proyectos
+
+<p class="meta">Universidad de Chile · 2024–2025</p>
+
+En estos cursos los estudiantes desarrollan proyectos con organizaciones reales. Como tutor, supervisaba y evaluaba esos proyectos.
+
+- Comportamiento Organizacional
+- Dirección Estratégica, en el equipo docente del profesor Claudio Pizarro
 
 ## Liderazgo
 
