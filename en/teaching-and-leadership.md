@@ -6,11 +6,11 @@ description: Teaching and student leadership experience of Marcelo Benítez Már
 ---
 ## Teaching
 
-**Outstanding Teaching Assistant Award 2025**, University of Chile.
+**Outstanding Teaching Assistant Award 2025**, University of Chile ([see the Department of Industrial Engineering news story](https://www.dii.uchile.cl/2026/11/06/premiacion-docente-dii-una-comunidad-que-ensena-acompana-y-transforma/), in Spanish).
 
 ### Teaching assistant
 
-<p class="meta">University of Chile · 2024–2025</p>
+<p class="meta">University of Chile | 2024–2025</p>
 
 - Probability
 - Modeling and Optimization
@@ -18,12 +18,12 @@ description: Teaching and student leadership experience of Marcelo Benítez Már
 
 ### Project tutor
 
-<p class="meta">University of Chile · 2024–2025</p>
+<p class="meta">University of Chile | 2025</p>
 
 In these courses, students carry out projects with real organizations. As a tutor, I supervised and assessed those projects.
 
 - Organizational Behavior
-- Strategic Management, on Professor Claudio Pizarro's teaching team
+- Strategic Management
 
 ## Leadership
 
@@ -32,6 +32,8 @@ In these courses, students carry out projects with real organizations. As a tuto
 <p class="meta">Co-founder and Director (2025–2026) · External Director (2026–present)</p>
 
 I co-founded and led a consulting club of more than 30 students. I supervised three pro bono consulting projects and built relationships with leading consulting firms. In 2025 we placed second in the BCG Case Competition.
+
+The club online: [LinkedIn](https://www.linkedin.com/company/beauchef-consulting-club/) · [Instagram](https://www.instagram.com/beauchefconsultingclub/)
 
 ### Team lead in an academic consulting project
 

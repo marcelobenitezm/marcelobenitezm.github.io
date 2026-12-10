@@ -6,11 +6,11 @@ description: Experiencia docente y de liderazgo estudiantil de Marcelo Benítez 
 ---
 ## Docencia
 
-**Premio Ayudante Docente Destacado 2025**, Universidad de Chile.
+**Premio Ayudante Docente Destacado 2025**, Universidad de Chile ([ver noticia del Departamento de Ingeniería Industrial](https://www.dii.uchile.cl/2026/11/06/premiacion-docente-dii-una-comunidad-que-ensena-acompana-y-transforma/)).
 
 ### Ayudante
 
-<p class="meta">Universidad de Chile · 2024–2025</p>
+<p class="meta">Universidad de Chile | 2024–2025</p>
 
 - Probabilidades
 - Modelamiento y Optimización
@@ -18,12 +18,12 @@ description: Experiencia docente y de liderazgo estudiantil de Marcelo Benítez 
 
 ### Tutor de proyectos
 
-<p class="meta">Universidad de Chile · 2024–2025</p>
+<p class="meta">Universidad de Chile | 2025</p>
 
 En estos cursos los estudiantes desarrollan proyectos con organizaciones reales. Como tutor, supervisaba y evaluaba esos proyectos.
 
 - Comportamiento Organizacional
-- Dirección Estratégica, en el equipo docente del profesor Claudio Pizarro
+- Dirección Estratégica.
 
 ## Liderazgo
 
@@ -32,6 +32,8 @@ En estos cursos los estudiantes desarrollan proyectos con organizaciones reales.
 <p class="meta">Cofundador y Director (2025–2026) · Director Externo (2026–actualidad)</p>
 
 Cofundé y lideré un club de consultoría de más de 30 estudiantes. Supervisé tres proyectos de consultoría pro bono y construí relaciones con firmas de consultoría líderes. En 2025 obtuvimos el segundo lugar en la BCG Case Competition.
+
+Club en redes: [LinkedIn](https://www.linkedin.com/company/beauchef-consulting-club/) · [Instagram](https://www.instagram.com/beauchefconsultingclub/)
 
 ### Líder de equipo en un proyecto de consultoría académica
 
