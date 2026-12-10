@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+{%- assign lang = page.lang | default: site.lang -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign nav_ref = page.ref -%}
+{%- if page.collection == "posts" -%}{%- assign nav_ref = "writing" -%}{%- endif -%}
+{%- comment -%} Página equivalente en el otro idioma (mismo `ref`). {%- endcomment -%}
+{%- assign alt = nil -%}
+{%- if page.ref -%}
+  {%- assign alt = site.pages | where: "ref", page.ref | where_exp: "p", "p.lang != lang" | first -%}
+  {%- unless alt -%}
+    {%- assign alt = site.posts | where: "ref", page.ref | where_exp: "p", "p.lang != lang" | first -%}
+  {%- endunless -%}
+{%- endif -%}
+<html lang="{{ lang }}">
+{% include head.html %}
+<body>
+  <a class="skip-link" href="#contenido">{{ t.skip }}</a>
+  {% include header.html %}
+  <main id="contenido" class="wrap">
+    {{ content }}
+  </main>
+  {% include footer.html %}
+</body>
+</html>

@@ -1,0 +1,16 @@
+---
+layout: default
+permalink: /404.html
+title: Página no encontrada · Page not found
+sitemap: false
+---
+{%- assign es = site.data.i18n.es -%}
+{%- assign en = site.data.i18n.en -%}
+<article class="page">
+  <h1>{{ es.not_found_title }}</h1>
+  <p>{{ es.not_found_text }} <a href="{{ es.home_url | relative_url }}">{{ es.not_found_link }}</a></p>
+  <div lang="en">
+    <h2>{{ en.not_found_title }}</h2>
+    <p>{{ en.not_found_text }} <a href="{{ en.home_url | relative_url }}">{{ en.not_found_link }}</a></p>
+  </div>
+</article>

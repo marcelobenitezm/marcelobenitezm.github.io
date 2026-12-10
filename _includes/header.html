@@ -1,0 +1,20 @@
+{%- assign lang_posts = site.posts | where: "lang", lang -%}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="site-name" href="{{ t.home_url | relative_url }}">{{ site.title }}</a>
+    <nav class="site-nav" aria-label="{{ t.nav_label }}">
+      <ul>
+        {%- for item in site.data.navigation[lang] %}
+        {%- if item.needs_posts and lang_posts.size == 0 %}{% continue %}{% endif %}
+        <li><a href="{{ item.url | relative_url }}"{% if item.ref == nav_ref %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    {%- if alt -%}
+      {%- assign switch_url = alt.url -%}
+    {%- else -%}
+      {%- assign switch_url = site.data.i18n[t.other_lang_code].home_url -%}
+    {%- endif %}
+    <a class="lang-switch" href="{{ switch_url | relative_url }}" hreflang="{{ t.other_lang_code }}" lang="{{ t.other_lang_code }}" aria-label="{{ t.lang_label }}: {{ t.other_lang }}">{{ t.other_lang }}</a>
+  </div>
+</header>

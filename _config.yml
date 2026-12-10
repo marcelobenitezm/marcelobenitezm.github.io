@@ -1,0 +1,61 @@
+title: Marcelo Benítez Márquez
+description: >-
+  Ingeniero Civil Industrial y Magíster en Gestión de Operaciones (Universidad de Chile).
+  Investigación de operaciones, analytics y estrategia.
+url: "https://marcelobenitezm.github.io"
+baseurl: ""
+lang: es
+
+author:
+  name: Marcelo Benítez Márquez
+  email: marcelobenitezni@gmail.com
+  linkedin: marcelo-benitez-marquez
+
+markdown: kramdown
+kramdown:
+  input: GFM
+sass:
+  style: compressed
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Material/
+  - material/
+  - CLAUDE.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - assets/fonts/OFL.txt
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+      lang: es
+      locale: es_CL
+  - scope:
+      path: "en"
+    values:
+      lang: en
+      locale: en_US
+  - scope:
+      path: "_posts"
+      type: posts
+    values:
+      layout: post
+      lang: es
+      locale: es_CL
+      permalink: /escritos/:year/:title/
+  - scope:
+      path: "en/_posts"
+      type: posts
+    values:
+      layout: post
+      lang: en
+      locale: en_US
+      permalink: /en/writing/:year/:title/

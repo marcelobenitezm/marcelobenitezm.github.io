@@ -1,0 +1,48 @@
+# Menú principal por idioma. `ref` debe coincidir con el `ref` del front matter de cada página.
+# `needs_posts: true` oculta el ítem mientras no haya posts en ese idioma.
+es:
+  - title: Inicio
+    url: /
+    ref: home
+  - title: Sobre mí
+    url: /sobre-mi/
+    ref: about
+  - title: Proyectos
+    url: /proyectos/
+    ref: projects
+  - title: Investigación
+    url: /investigacion/
+    ref: research
+  - title: Docencia y liderazgo
+    url: /docencia-y-liderazgo/
+    ref: teaching
+  - title: Escritos
+    url: /escritos/
+    ref: writing
+    needs_posts: true
+  - title: Contacto
+    url: /contacto/
+    ref: contact
+en:
+  - title: Home
+    url: /en/
+    ref: home
+  - title: About
+    url: /en/about/
+    ref: about
+  - title: Projects
+    url: /en/projects/
+    ref: projects
+  - title: Research
+    url: /en/research/
+    ref: research
+  - title: Teaching & leadership
+    url: /en/teaching-and-leadership/
+    ref: teaching
+  - title: Writing
+    url: /en/writing/
+    ref: writing
+    needs_posts: true
+  - title: Contact
+    url: /en/contact/
+    ref: contact

@@ -1,0 +1,29 @@
+# Textos fijos de la interfaz.
+es:
+  home_url: /
+  skip: Saltar al contenido
+  nav_label: Navegación principal
+  lang_label: Idioma
+  other_lang: English
+  other_lang_code: en
+  tagline: Ingeniero Civil Industrial · Magíster en Gestión de Operaciones
+  back_to_writing: Volver a Escritos
+  no_posts: Pronto publicaré aquí mis primeros escritos.
+  not_found_title: Página no encontrada
+  not_found_text: La página que buscas no existe o cambió de dirección.
+  not_found_link: Ir al inicio
+  months: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
+en:
+  home_url: /en/
+  skip: Skip to content
+  nav_label: Main navigation
+  lang_label: Language
+  other_lang: Español
+  other_lang_code: es
+  tagline: Industrial Engineer · Master in Operations Management
+  back_to_writing: Back to Writing
+  no_posts: My first articles will appear here soon.
+  not_found_title: Page not found
+  not_found_text: The page you are looking for does not exist or has moved.
+  not_found_link: Go to the home page
+  months: [January, February, March, April, May, June, July, August, September, October, November, December]
