@@ -4,9 +4,7 @@ ref: home
 permalink: /
 description: Ingeniero Civil Industrial y Magíster en Gestión de Operaciones (Universidad de Chile). Uno la investigación de operaciones y el analytics con la estrategia.
 ---
-{% comment %}[COMPLETAR: foto profesional: definir author.photo en _config.yml]{% endcomment %}
-<section class="hero{% if site.author.photo and site.author.photo != "" %} has-photo{% endif %}">
-  {% include portrait.html %}
+<section class="hero">
   <div class="hero-text">
     <h1>Marcelo Benítez Márquez</h1>
     <p class="lead">Ingeniero Civil Industrial y Magíster en Gestión de Operaciones, Universidad de Chile.</p>

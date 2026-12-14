@@ -1,0 +1,17 @@
+{%- comment -%} Columna de perfil: foto, títulos y enlaces. Usa `lang` y `t` del layout default. {%- endcomment -%}
+<aside class="profile" aria-label="{{ t.profile_label }}">
+  {%- if site.author.photo and site.author.photo != "" %}
+  <img class="profile-photo" src="{{ site.author.photo | relative_url }}" alt="{{ t.photo_alt }}" width="{{ site.author.photo_width }}" height="{{ site.author.photo_height }}">
+  {%- endif %}
+  <p class="profile-name">{{ site.author.name }}</p>
+  <p class="profile-title">{{ t.profile_title }}</p>
+  <ul class="profile-links">
+    <li>{% include icon.html name="pin" %}<span>Santiago, Chile</span></li>
+    <li>{% include icon.html name="university" %}<a href="https://uchile.cl/">{{ t.university }}</a></li>
+    <li>{% include icon.html name="mail" %}<a href="mailto:{{ site.author.email }}">Email</a></li>
+    <li>{% include icon.html name="linkedin" %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" rel="me">LinkedIn</a></li>
+    {%- if site.author.cv_url and site.author.cv_url != "" %}
+    <li>{% include icon.html name="file" %}<a href="{{ site.author.cv_url }}" rel="noopener">CV</a></li>
+    {%- endif %}
+  </ul>
+</aside>

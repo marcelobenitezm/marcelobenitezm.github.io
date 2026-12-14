@@ -16,9 +16,12 @@
 <body>
   <a class="skip-link" href="#contenido">{{ t.skip }}</a>
   {% include header.html %}
-  <main id="contenido" class="wrap">
-    {{ content }}
-  </main>
+  <div class="wrap wide layout">
+    {% include sidebar.html %}
+    <main id="contenido" class="content">
+      {{ content }}
+    </main>
+  </div>
   {% include footer.html %}
 </body>
 </html>

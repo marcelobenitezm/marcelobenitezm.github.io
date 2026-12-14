@@ -4,8 +4,7 @@ ref: home
 permalink: /en/
 description: Industrial Engineer and Master in Operations Management (University of Chile). I bring together operations research, analytics and strategy.
 ---
-<section class="hero{% if site.author.photo and site.author.photo != "" %} has-photo{% endif %}">
-  {% include portrait.html %}
+<section class="hero">
   <div class="hero-text">
     <h1>Marcelo Benítez Márquez</h1>
     <p class="lead">Industrial Engineer and Master in Operations Management, University of Chile.</p>

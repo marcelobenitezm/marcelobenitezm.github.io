@@ -9,7 +9,8 @@ $muted: #555;            // contraste 7,5:1 sobre blanco
 $line: #e2e5ea;
 $bg: #fff;
 $bg-soft: #f6f7f9;
-$measure: 42rem;
+$measure: 42rem;         // ancho de lectura de la columna de contenido
+$wide: 62rem;            // ancho total con la columna de perfil
 
 @font-face {
   font-family: "Hind";
@@ -44,13 +45,108 @@ body {
   min-height: 100vh;
 }
 
-main { flex: 1; }
-
 .wrap {
   width: 100%;
   max-width: $measure;
   margin: 0 auto;
   padding: 0 1.25rem;
+  &.wide { max-width: $wide; }
+}
+
+// Dos columnas: perfil (~20 %) + contenido (~80 %). En móvil, el perfil va arriba y compacto.
+.layout { flex: 1; }
+.content { min-width: 0; }
+
+.profile {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr;
+  gap: .15rem 1rem;
+  align-items: center;
+  padding-bottom: 1.25rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid $line;
+}
+.profile-photo {
+  grid-row: span 2;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.profile-name {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.05rem;
+  line-height: 1.3;
+  align-self: end;
+}
+.profile-title {
+  margin: 0;
+  font-size: .85rem;
+  line-height: 1.4;
+  color: $muted;
+  align-self: start;
+}
+.profile-links {
+  grid-column: 1 / -1;
+  list-style: none;
+  padding: 0;
+  margin: .9rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.1rem;
+  font-size: .85rem;
+  color: $muted;
+  li {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: .45rem;
+  }
+  a { color: $muted; text-decoration: none; }
+  a:hover { color: $accent; text-decoration: underline; }
+  svg {
+    width: 1rem;
+    height: 1rem;
+    flex: none;
+    fill: none;
+    stroke: $accent;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+@media (min-width: 52rem) {
+  .layout {
+    display: grid;
+    grid-template-columns: 13.5rem minmax(0, 1fr);
+    gap: 3.5rem;
+    align-items: start;
+  }
+  .content { max-width: $measure; }
+  .profile {
+    display: block;
+    position: sticky;
+    top: 1.5rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .profile-photo {
+    display: block;
+    width: 11rem;
+    height: 11rem;
+    margin-bottom: 1rem;
+    border: 4px solid $bg-soft;
+  }
+  .profile-name { font-size: 1.15rem; margin-bottom: .3rem; }
+  .profile-title { margin-bottom: 1.25rem; }
+  .profile-links {
+    flex-direction: column;
+    gap: .55rem;
+    margin: 0;
+  }
 }
 
 // Tipografía
@@ -181,15 +277,6 @@ a {
   h1 { font-size: 2.2rem; margin-bottom: .5rem; }
   .lead { margin-bottom: 1rem; }
 }
-.portrait {
-  display: block;
-  width: 8.5rem;
-  height: 8.5rem;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 3px solid $bg-soft;
-  margin-bottom: 1.25rem;
-}
 .facts {
   list-style: none;
   padding: 0;
@@ -280,20 +367,6 @@ a {
 @media (min-width: 40rem) {
   h1 { font-size: 2.4rem; }
   .hero h1 { font-size: 2.75rem; }
-  .hero.has-photo {
-    display: grid;
-    grid-template-columns: 1fr 11rem;
-    gap: 2rem;
-    align-items: start;
-  }
-  .hero .portrait {
-    grid-column: 2;
-    grid-row: 1;
-    width: 11rem;
-    height: 11rem;
-    margin: .5rem 0 0;
-  }
-  .hero-text { grid-column: 1; grid-row: 1; }
   .pillars { grid-template-columns: repeat(3, 1fr); }
   .pillars .card { margin: 0; }
 }
