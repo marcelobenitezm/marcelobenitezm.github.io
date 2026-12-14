@@ -27,6 +27,13 @@ He desarrollado esa forma de trabajar en la consultoría, en la investigación a
   <li><span class="role">Intercambio académico · Geneva School of Economics and Management, Universidad de Ginebra (Suiza)</span><span class="meta">Septiembre 2023 – febrero 2024 · Estrategia, business analytics, marketing, economía laboral y econometría</span></li>
 </ul>
 
+<figure class="gallery">
+  <img src="{{ '/assets/img/ginebra-universidad.webp' | relative_url }}" alt="Marcelo Benítez en el atrio de un edificio universitario en Ginebra" width="600" height="750" loading="lazy">
+  <img src="{{ '/assets/img/ginebra-gsem.webp' | relative_url }}" alt="Diapositiva de bienvenida de la Geneva School of Economics and Management, 21 de septiembre de 2023" width="600" height="750" loading="lazy">
+  <img src="{{ '/assets/img/ginebra-ciudad.webp' | relative_url }}" alt="Banderas de Ginebra y de Suiza sobre un puente en Ginebra" width="600" height="750" loading="lazy">
+  <figcaption>Intercambio en la Universidad de Ginebra, 2023–2024.</figcaption>
+</figure>
+
 ## Herramientas y competencias
 
 - **Modelamiento y datos:** Python, R y SQL; optimización con Gurobi; técnicas de machine learning.

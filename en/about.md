@@ -27,6 +27,13 @@ I have developed this way of working in consulting, in academic research and as 
   <li><span class="role">Academic exchange · Geneva School of Economics and Management, University of Geneva (Switzerland)</span><span class="meta">September 2023 – February 2024 · Strategy, business analytics, marketing, labor economics and econometrics</span></li>
 </ul>
 
+<figure class="gallery">
+  <img src="{{ '/assets/img/ginebra-universidad.webp' | relative_url }}" alt="Marcelo Benítez in the atrium of a university building in Geneva" width="600" height="750" loading="lazy">
+  <img src="{{ '/assets/img/ginebra-gsem.webp' | relative_url }}" alt="Welcome slide of the Geneva School of Economics and Management, 21 September 2023" width="600" height="750" loading="lazy">
+  <img src="{{ '/assets/img/ginebra-ciudad.webp' | relative_url }}" alt="Flags of Geneva and Switzerland on a bridge in Geneva" width="600" height="750" loading="lazy">
+  <figcaption>Exchange at the University of Geneva, 2023–2024.</figcaption>
+</figure>
+
 ## Tools and skills
 
 - **Modeling and data:** Python, R and SQL; optimization with Gurobi; machine learning techniques.

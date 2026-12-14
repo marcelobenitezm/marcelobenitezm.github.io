@@ -301,3 +301,24 @@ a {
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+// Galería de fotos (Sobre mí)
+.gallery {
+  margin: 1.5rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .5rem;
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+  figcaption {
+    grid-column: 1 / -1;
+    font-size: .9rem;
+    color: $muted;
+  }
+}
