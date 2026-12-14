@@ -1,0 +1,3 @@
+{%- if site.author.photo != "" and site.author.photo -%}
+<img class="portrait" src="{{ site.author.photo | relative_url }}" alt="{{ site.data.i18n[page.lang].photo_alt }}" width="{{ site.author.photo_width }}" height="{{ site.author.photo_height }}">
+{%- endif -%}

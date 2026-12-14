@@ -4,15 +4,24 @@ ref: home
 permalink: /
 description: Ingeniero Civil Industrial y Magíster en Gestión de Operaciones (Universidad de Chile). Uno la investigación de operaciones y el analytics con la estrategia.
 ---
-{% comment %}[COMPLETAR: foto profesional en assets/img/ (WebP, < 100 KB) con texto alternativo]{% endcomment %}
-<section class="hero">
-  <h1>Marcelo Benítez Márquez</h1>
-  <p class="lead">Ingeniero Civil Industrial y Magíster en Gestión de Operaciones, Universidad de Chile.</p>
-  <p>Uno la investigación de operaciones y el analytics con la estrategia: estructuro problemas complejos, los modelo con datos y traduzco los resultados en decisiones concretas.</p>
-  <p class="motto">Resolver · Liderar · Enseñar</p>
-  <div class="actions">
-    <a class="button" href="{{ '/contacto/' | relative_url }}">Contacto</a>
-    <a class="button secondary" href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+{% comment %}[COMPLETAR: foto profesional: definir author.photo en _config.yml]{% endcomment %}
+<section class="hero{% if site.author.photo and site.author.photo != "" %} has-photo{% endif %}">
+  {% include portrait.html %}
+  <div class="hero-text">
+    <h1>Marcelo Benítez Márquez</h1>
+    <p class="lead">Ingeniero Civil Industrial y Magíster en Gestión de Operaciones, Universidad de Chile.</p>
+    <p>Uno la investigación de operaciones y el analytics con la estrategia: estructuro problemas complejos, los modelo con datos y traduzco los resultados en decisiones concretas.</p>
+    <p class="motto">Resolver · Liderar · Enseñar</p>
+    <ul class="facts">
+      <li>5 proyectos en 4 industrias</li>
+      <li>Premio Ayudante Docente Destacado 2025</li>
+      <li>Intercambio en la Universidad de Ginebra</li>
+    </ul>
+    <div class="actions">
+      <a class="button" href="{{ '/contacto/' | relative_url }}">Contacto</a>
+      <a class="button secondary" href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+      {% include cv-button.html %}
+    </div>
   </div>
 </section>
 
