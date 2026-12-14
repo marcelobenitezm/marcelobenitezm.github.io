@@ -27,9 +27,7 @@ In these courses, students carry out projects with real organizations. As a tuto
 
 ## Leadership
 
-### Beauchef Consulting Club
-
-<p class="meta">Co-founder and Director (2025–2026) · External Director (2026–present)</p>
+<div class="entry-logo"><img class="logo" src="{{ '/assets/img/logos/bcc.png' | relative_url }}" alt="" width="28" height="28"><div><h3 id="beauchef-consulting-club">Beauchef Consulting Club</h3><p class="meta">Co-founder and Director (2025–2026) · External Director (2026–present)</p></div></div>
 
 I co-founded and led a consulting club of more than 30 students. I supervised three pro bono consulting projects and built relationships with leading consulting firms. In 2025 we placed second in the BCG Case Competition.
 

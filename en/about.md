@@ -4,27 +4,27 @@ ref: about
 permalink: /en/about/
 description: Education, experience and skills of Marcelo Benítez Márquez.
 ---
-I grew up between Nicaragua, Mexico and Chile. I moved to Santiago for my final year of high school and went on to study at the University of Chile, where I earned my degree in Industrial Engineering and a Master's in Operations Management, including an exchange semester at the University of Geneva, Switzerland. That path taught me to adapt quickly and to work with people from very different backgrounds.
+I grew up between Nicaragua, Chile and Mexico, and returned to Santiago to finish high school and enter the University of Chile, where I trained as an Industrial Engineer and earned a Master's in Operations Management, including an exchange semester at the University of Geneva, Switzerland. That path taught me to adapt quickly, to look at problems from different perspectives and to work with people from very different backgrounds.
 
-My work sits at the intersection of operations research, analytics and strategy: I structure complex problems, model them with data and translate them into concrete decisions. I have applied this approach in logistics, transportation and strategy consulting projects across aquaculture, mining, construction and retail; in my thesis, where I estimated inventory under imperfect records in the Chilean Ministry of Health's Food Programs; and in teaching and student leadership, as a teaching assistant and co-founder of the Beauchef Consulting Club.
+My work sits at the intersection of operations research, analytics and strategy: I structure complex problems, model them with data and turn the results into concrete decisions. I have applied this approach in logistics, transportation and strategy consulting projects across aquaculture, mining, construction and retail, and in my thesis, where I estimated inventory under imperfect records in the Chilean Ministry of Health's Food Programs. I have also brought it to teaching and student leadership, as a teaching assistant in Department of Industrial Engineering courses and co-founder of Beauchef Consulting Club.
 
 I am now looking to keep growing in supply chain, operations and business transformation, whether in consulting or in corporate roles, and to take on increasing leadership and management responsibilities.
 
 ## Experience
 
 <ul class="timeline">
-  <li><span class="role">Consulting Analyst · The Optimal Partner</span><span class="meta">May 2026 – November 2026 · Santiago</span></li>
-  <li><span class="role">Intern, Consulting Analyst · CIS Consultores</span><span class="meta">July 2025 – October 2025 · Santiago</span></li>
-  <li><span class="role">Research Assistant · Department of Industrial Engineering, University of Chile</span><span class="meta">March 2023 – September 2023 · Santiago</span></li>
-  <li><span class="role">Intern, Logistics Optimization Consulting · The Optimal Partner</span><span class="meta">December 2022 – March 2023 · Santiago</span></li>
+  <li><div class="entry"><div class="entry-head"><span class="role">Consulting Analyst · The Optimal Partner</span><span class="date">May 2026 – Nov 2026</span></div><span class="meta">Santiago</span></div></li>
+  <li><div class="entry"><div class="entry-head"><span class="role">Intern, Consulting Analyst · CIS Consultores</span><span class="date">Jul 2025 – Oct 2025</span></div><span class="meta">Santiago</span></div></li>
+  <li><div class="entry"><div class="entry-head"><span class="role">Research Assistant · Department of Industrial Engineering, University of Chile</span><span class="date">Mar 2023 – Sep 2023</span></div><span class="meta">Santiago</span></div></li>
+  <li><div class="entry"><div class="entry-head"><span class="role">Intern, Logistics Optimization Consulting · The Optimal Partner</span><span class="date">Dec 2022 – Mar 2023</span></div><span class="meta">Santiago</span></div></li>
 </ul>
 
 ## Education
 
-<ul class="timeline">
-  <li><span class="role">Master in Operations Management · University of Chile</span><span class="meta">2025 – 2026 · GPA 6.4/7.0</span></li>
-  <li><span class="role">Industrial Engineering · University of Chile</span><span class="meta">2020 – 2026 · GPA 7.0/7.0 · Outstanding Student every year from 2020 to 2025 · Department of Industrial Engineering Honor Roll 2024</span></li>
-  <li><span class="role">Academic exchange · Geneva School of Economics and Management, University of Geneva (Switzerland)</span><span class="meta">September 2023 – February 2024 · Strategy, business analytics, marketing, labor economics and econometrics</span></li>
+<ul class="timeline with-logos">
+  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="28" height="28"><div class="entry"><div class="entry-head"><span class="role">Master in Operations Management · University of Chile</span><span class="date">2025 – 2026</span></div><span class="meta">GPA 6.4/7.0</span></div></li>
+  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="28" height="28"><div class="entry"><div class="entry-head"><span class="role">Industrial Engineering · University of Chile</span><span class="date">2020 – 2026</span></div><span class="meta">GPA 7.0/7.0 · Outstanding Student every year from 2020 to 2025 · Member of the Department of Industrial Engineering Honor Roll 2024</span></div></li>
+  <li><img class="logo" src="{{ '/assets/img/logos/unige.png' | relative_url }}" alt="" width="28" height="28"><div class="entry"><div class="entry-head"><span class="role">Academic exchange · Geneva School of Economics and Management, University of Geneva (Switzerland)</span><span class="date">Sep 2023 – Feb 2024</span></div><span class="meta">Strategy, business analytics, marketing, labor economics and econometrics</span></div></li>
 </ul>
 
 <figure class="gallery">
@@ -42,6 +42,6 @@ I am now looking to keep growing in supply chain, operations and business transf
 
 ## Languages
 
-Spanish (native) · English B2 (TOEFL ITP) · French (basic, A2).
+Spanish (native), English ([professional working proficiency, B2 TOEFL ITP](https://drive.google.com/drive/folders/18BLgG7R9DQ0MPMeWAS-UYFXGj5eEw26B?usp=sharing)) and French (basic, A2).
 
 {% comment %}[COMPLETAR: Dropbox link to the CV, on stand-by]{% endcomment %}

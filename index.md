@@ -9,7 +9,6 @@ description: Ingeniero Civil Industrial y Magíster en Gestión de Operaciones (
     <h1>Marcelo Benítez Márquez</h1>
     <p class="lead">Ingeniero Civil Industrial y Magíster en Gestión de Operaciones, Universidad de Chile.</p>
     <p>Convierto datos y modelos en mejores decisiones de operación, logística y cadena de suministro, uniendo el rigor analítico con la visión de negocio.</p>
-    <p class="motto">Resolver · Liderar · Enseñar</p>
     <ul class="facts">
       <li>5 proyectos en 4 industrias</li>
       <li>Premio Ayudante Docente Destacado 2025</li>
@@ -36,7 +35,7 @@ description: Ingeniero Civil Industrial y Magíster en Gestión de Operaciones (
   </li>
   <li class="card">
     <h2>Liderar y enseñar</h2>
-    <p>Premio Ayudante Docente Destacado 2025 y cofundador del Beauchef Consulting Club.</p>
+    <p>Premio Ayudante Docente Destacado 2025 y cofundador de Beauchef Consulting Club.</p>
     <p><a href="{{ '/docencia-y-liderazgo/' | relative_url }}">Ver docencia y liderazgo</a></p>
   </li>
 </ul>
