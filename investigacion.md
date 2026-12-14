@@ -11,7 +11,9 @@ description: Tesis de magíster sobre estimación bayesiana de inventario en los
 <p class="meta">Tesis de Magíster en Gestión de Operaciones y memoria de Ingeniería Civil Industrial · Universidad de Chile, 2026<br>
 Profesor guía: Marcelo Olivares Acuña · Comisión: Rafael Epstein Numhauser y Cristian Cofré Sasso</p>
 
-{% comment %}[COMPLETAR: enlace a la tesis en el repositorio de la Universidad de Chile]{% endcomment %}
+[Ver la tesis en el sitio del Magíster en Gestión de Operaciones](https://www.mgo.uchile.cl/tesis/)
+
+{% comment %}[COMPLETAR: reemplazar por el enlace al repositorio de la Biblioteca de la U. de Chile]{% endcomment %}
 
 **Contexto.** Los Programas Alimentarios del Ministerio de Salud (MINSAL) aseguran requerimientos nutricionales de la población materno-infantil y de las personas mayores. En 2024 atendieron del orden de 1,6 millones de beneficiarios. En la red conviven registros manuales y digitales poco integrados, y flujos no observados, como mermas o traspasos, generan errores en el registro de inventario. Eso dificulta evaluar la gestión de inventario y anticipar quiebres de stock.
 

@@ -11,7 +11,9 @@ description: Master's thesis on Bayesian inventory estimation in the Chilean Min
 <p class="meta">Master's thesis in Operations Management and Industrial Engineering degree thesis · University of Chile, 2026 · Written in Spanish<br>
 Advisor: Marcelo Olivares Acuña · Committee: Rafael Epstein Numhauser and Cristian Cofré Sasso</p>
 
-{% comment %}[COMPLETAR: link to the thesis in the University of Chile repository]{% endcomment %}
+[See the thesis on the Master in Operations Management website](https://www.mgo.uchile.cl/tesis/) (in Spanish)
+
+{% comment %}[COMPLETAR: replace with the University of Chile Library repository link]{% endcomment %}
 
 **Context.** The Food Programs of the Chilean Ministry of Health (MINSAL) secure the nutritional requirements of mothers, infants and older adults. In 2024 they served roughly 1.6 million beneficiaries. Across the network, manual and digital records coexist with little integration, and unobserved flows, such as shrinkage or transfers, create inventory record errors. This makes it hard to assess inventory management and anticipate stockouts.
 
