@@ -4,11 +4,11 @@ ref: about
 permalink: /sobre-mi/
 description: Formación, trayectoria y herramientas de Marcelo Benítez Márquez.
 ---
-Soy Ingeniero Civil Industrial y Magíster en Gestión de Operaciones de la Universidad de Chile. Trabajo en el cruce entre la investigación de operaciones, el análisis de datos y la estrategia: resolver problemas complejos de operaciones y de negocio a partir de datos y modelos, con rigor analítico que se traduzca en resultados concretos.
+Crecí entre Nicaragua, México y Chile. Llegué a Santiago para mi último año de colegio y me formé en la Universidad de Chile como Ingeniero Civil Industrial y Magíster en Gestión de Operaciones, con un semestre de intercambio en la Universidad de Ginebra, Suiza. Esa trayectoria me enseñó a adaptarme rápido y a trabajar con personas de contextos muy distintos.
 
-He desarrollado esa forma de trabajar en la consultoría, en la investigación académica y como ayudante docente. Me interesa contribuir a iniciativas de transformación de alto impacto. El respeto por el trabajo en equipo, la curiosidad, la proactividad y la integridad guían mi forma de trabajar.
+Trabajo en el cruce entre la investigación de operaciones, la analítica y la estrategia: estructuro problemas complejos, los modelo con datos y los traduzco en decisiones concretas. He aplicado este enfoque en proyectos de consultoría de logística, transporte y estrategia en acuicultura, minería, construcción y retail; en mi tesis, donde estimé inventarios bajo registros imperfectos en los Programas Alimentarios del Ministerio de Salud; y en la docencia, como ayudante y cofundador del Beauchef Consulting Club.
 
-{% comment %}[COMPLETAR: párrafo personal (bio.md está vacío): qué te motiva, intereses, etc.]{% endcomment %}
+Hoy busco seguir creciendo en supply chain, operaciones y transformación de negocios, ya sea en consultoría o en roles corporativos, y asumir progresivamente responsabilidades de liderazgo y gestión.
 
 ## Trayectoria
 

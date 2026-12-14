@@ -4,11 +4,11 @@ ref: about
 permalink: /en/about/
 description: Education, experience and skills of Marcelo Benítez Márquez.
 ---
-I am an Industrial Engineer with a Master's degree in Operations Management from the University of Chile. My work sits at the intersection of operations research, data analysis and strategy: solving complex operations and business problems with data and models, with analytical rigor that translates into concrete results.
+I grew up between Nicaragua, Mexico and Chile. I moved to Santiago for my final year of high school and went on to study at the University of Chile, where I earned my degree in Industrial Engineering and a Master's in Operations Management, including an exchange semester at the University of Geneva, Switzerland. That path taught me to adapt quickly and to work with people from very different backgrounds.
 
-I have developed this way of working in consulting, in academic research and as a teaching assistant. I want to contribute to high-impact transformation initiatives. Respect for teamwork, curiosity, proactivity and integrity guide the way I work.
+My work sits at the intersection of operations research, analytics and strategy: I structure complex problems, model them with data and translate them into concrete decisions. I have applied this approach in logistics, transportation and strategy consulting projects across aquaculture, mining, construction and retail; in my thesis, where I estimated inventory under imperfect records in the Chilean Ministry of Health's Food Programs; and in teaching and student leadership, as a teaching assistant and co-founder of the Beauchef Consulting Club.
 
-{% comment %}[COMPLETAR: personal paragraph, mirror of the Spanish one]{% endcomment %}
+I am now looking to keep growing in supply chain, operations and business transformation, whether in consulting or in corporate roles, and to take on increasing leadership and management responsibilities.
 
 ## Experience
 

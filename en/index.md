@@ -8,7 +8,7 @@ description: Industrial Engineer and Master in Operations Management (University
   <div class="hero-text">
     <h1>Marcelo Benítez Márquez</h1>
     <p class="lead">Industrial Engineer and Master in Operations Management, University of Chile.</p>
-    <p>I bring together operations research, analytics and strategy: I structure complex problems, model them with data and turn the results into concrete decisions.</p>
+    <p>I turn data and models into better operations, logistics and supply chain decisions, combining analytical rigor with business insight.</p>
     <p class="motto">Solve · Lead · Teach</p>
     <ul class="facts">
       <li>5 projects across 4 industries</li>
