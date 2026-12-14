@@ -13,9 +13,9 @@ author:
   # Enlace al CV en Dropbox (que abra la vista de Dropbox, dl=0). Vacío = el botón no se muestra.
   cv_url: ""
   # Ruta de la foto, p. ej. /assets/img/marcelo-benitez.jpg. Vacío = sin foto.
-  photo: ""
-  photo_width: 400
-  photo_height: 400
+  photo: /assets/img/marcelo-benitez.webp
+  photo_width: 480
+  photo_height: 480
 
 markdown: kramdown
 kramdown:
