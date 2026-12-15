@@ -19,7 +19,7 @@ author:
 
 # Analítica sin cookies (GoatCounter). Escribe aquí el código de tu cuenta,
 # p. ej. "marcelobenitezm" para https://marcelobenitezm.goatcounter.com. Vacío = desactivada.
-goatcounter: ""
+goatcounter: "marcelobenitezm"
 
 markdown: kramdown
 kramdown:
