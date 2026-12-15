@@ -13,18 +13,18 @@ Hoy busco seguir creciendo en supply chain, operaciones y transformación de neg
 ## Trayectoria
 
 <ul class="timeline">
-  <li><div class="entry"><div class="entry-head"><span class="role">Consultor Analista · The Optimal Partner</span><span class="date">may. 2026 – nov. 2026</span></div><span class="meta">Santiago</span></div></li>
-  <li><div class="entry"><div class="entry-head"><span class="role">Práctica profesional, Consultor Analista · CIS Consultores</span><span class="date">jul. 2025 – oct. 2025</span></div><span class="meta">Santiago</span></div></li>
-  <li><div class="entry"><div class="entry-head"><span class="role">Asistente de investigación · Departamento de Ingeniería Industrial, Universidad de Chile</span><span class="date">mar. 2023 – sept. 2023</span></div><span class="meta">Santiago</span></div></li>
-  <li><div class="entry"><div class="entry-head"><span class="role">Práctica profesional, Consultoría en Optimización Logística · The Optimal Partner</span><span class="date">dic. 2022 – mar. 2023</span></div><span class="meta">Santiago</span></div></li>
+  <li><div class="entry"><div class="entry-head"><span class="role">Consultor Analista | The Optimal Partner</span><span class="date">may. 2026 – nov. 2026</span></div><span class="meta">Santiago</span></div></li>
+  <li><div class="entry"><div class="entry-head"><span class="role">Práctica profesional, Consultor Analista | CIS Consultores</span><span class="date">jul. 2025 – oct. 2025</span></div><span class="meta">Santiago</span></div></li>
+  <li><div class="entry"><div class="entry-head"><span class="role">Asistente de investigación | Departamento de Ingeniería Industrial, Universidad de Chile</span><span class="date">mar. 2023 – sept. 2023</span></div><span class="meta">Santiago</span></div></li>
+  <li><div class="entry"><div class="entry-head"><span class="role">Práctica profesional, Consultoría en Optimización Logística | The Optimal Partner</span><span class="date">dic. 2022 – mar. 2023</span></div><span class="meta">Santiago</span></div></li>
 </ul>
 
 ## Formación
 
 <ul class="timeline with-logos">
-  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Magíster en Gestión de Operaciones · Universidad de Chile</span><span class="date">2025 – 2026</span></div><span class="meta">Promedio 6,4/7,0</span></div></li>
-  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Ingeniería Civil Industrial · Universidad de Chile</span><span class="date">2020 – 2026</span></div><span class="meta">Promedio 7,0/7,0 | Alumno Destacado de forma consecutiva entre 2020 y 2025 | Miembro del Cuadro de Honor 2024 del Departamento de Ingeniería Industrial</span></div></li>
-  <li><img class="logo" src="{{ '/assets/img/logos/unige.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Intercambio académico · Geneva School of Economics and Management, Universidad de Ginebra (Suiza)</span><span class="date">sept. 2023 – feb. 2024</span></div><span class="meta">Promedio 5,55/6,0 | Semestre de intercambio enfocado en estrategia, business analytics, marketing, economía laboral y econometría, que fortaleció mi rigor analítico y mi perspectiva global en un entorno académico bilingüe (inglés y francés).</span></div></li>
+  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Magíster en Gestión de Operaciones | Universidad de Chile</span><span class="date">2025 – 2026</span></div><span class="meta">Promedio 6,4/7,0 | Beca de excelencia académica otorgada por el Comité Académico del MGO</span></div></li>
+  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Ingeniería Civil Industrial | Universidad de Chile</span><span class="date">2020 – 2026</span></div><span class="meta">Promedio 7,0/7,0 | Alumno Destacado de forma consecutiva entre 2020 y 2025 | Miembro del Cuadro de Honor 2024 del Departamento de Ingeniería Industrial</span></div></li>
+  <li><img class="logo" src="{{ '/assets/img/logos/unige.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Intercambio académico | Geneva School of Economics and Management, Universidad de Ginebra (Suiza)</span><span class="date">sept. 2023 – feb. 2024</span></div><span class="meta">Promedio 5,55/6,0 | Semestre de intercambio enfocado en estrategia, business analytics, marketing, economía laboral y econometría, que fortaleció mi rigor analítico y mi perspectiva global en un entorno académico bilingüe (inglés y francés).</span></div></li>
 </ul>
 
 <figure class="gallery">
