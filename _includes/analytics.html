@@ -1,0 +1,7 @@
+{%- comment -%}
+  GoatCounter: cuenta visitas sin cookies ni datos personales.
+  Solo se activa si hay código en _config.yml y en el sitio publicado (no en pruebas locales).
+{%- endcomment -%}
+{%- if site.goatcounter and site.goatcounter != "" and jekyll.environment == "production" %}
+  <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{%- endif %}

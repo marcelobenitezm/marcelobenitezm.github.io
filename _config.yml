@@ -17,6 +17,10 @@ author:
   photo_width: 480
   photo_height: 480
 
+# Analítica sin cookies (GoatCounter). Escribe aquí el código de tu cuenta,
+# p. ej. "marcelobenitezm" para https://marcelobenitezm.goatcounter.com. Vacío = desactivada.
+goatcounter: ""
+
 markdown: kramdown
 kramdown:
   input: GFM
