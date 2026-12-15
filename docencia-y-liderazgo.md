@@ -27,7 +27,7 @@ En estos cursos los estudiantes desarrollan proyectos con organizaciones reales.
 
 ## Liderazgo
 
-<div class="entry-logo"><img class="logo" src="{{ '/assets/img/logos/bcc.png' | relative_url }}" alt="" width="28" height="28"><div><h3 id="beauchef-consulting-club">Beauchef Consulting Club</h3><p class="meta">Cofundador y Director (2025–2026) · Director Externo (2026–actualidad)</p></div></div>
+<div class="entry-logo"><img class="logo" src="{{ '/assets/img/logos/bcc.png' | relative_url }}" alt="" width="36" height="36"><div><h3 id="beauchef-consulting-club">Beauchef Consulting Club</h3><p class="meta">Cofundador y Director (2025–2026) · Director Externo (2026–actualidad)</p></div></div>
 
 Cofundé y lideré un club de consultoría de más de 30 estudiantes. Supervisé tres proyectos de consultoría pro bono y construí relaciones con firmas de consultoría líderes. En 2025 obtuvimos el segundo lugar en la BCG Case Competition.
 

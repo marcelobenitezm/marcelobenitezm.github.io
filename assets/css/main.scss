@@ -371,13 +371,13 @@ a {
   .meta { display: block; margin: .15rem 0 0; }
 }
 
-// Logos institucionales (escala de grises, 28 px, a la izquierda)
+// Logos institucionales (escala de grises, 36 px, a la izquierda)
 .logo {
   flex: none;
-  width: 28px;
-  height: 28px;
+  width: 36px;
+  height: 36px;
   object-fit: contain;
-  margin-top: .15rem;
+  margin-top: 0;
   filter: grayscale(1);
 }
 .entry-logo {
@@ -386,7 +386,7 @@ a {
   align-items: flex-start;
   margin: 1.5rem 0 .5rem;
   h3 { margin: 0; }
-  .logo { margin-top: .3rem; }
+  .logo { margin-top: .1rem; }
   .meta { margin: .15rem 0 0; }
 }
 

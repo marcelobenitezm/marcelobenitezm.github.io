@@ -22,9 +22,9 @@ I am now looking to keep growing in supply chain, operations and business transf
 ## Education
 
 <ul class="timeline with-logos">
-  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="28" height="28"><div class="entry"><div class="entry-head"><span class="role">Master in Operations Management · University of Chile</span><span class="date">2025 – 2026</span></div><span class="meta">GPA 6.4/7.0</span></div></li>
-  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="28" height="28"><div class="entry"><div class="entry-head"><span class="role">Industrial Engineering · University of Chile</span><span class="date">2020 – 2026</span></div><span class="meta">GPA 7.0/7.0 · Outstanding Student every year from 2020 to 2025 · Member of the Department of Industrial Engineering Honor Roll 2024</span></div></li>
-  <li><img class="logo" src="{{ '/assets/img/logos/unige.png' | relative_url }}" alt="" width="28" height="28"><div class="entry"><div class="entry-head"><span class="role">Academic exchange · Geneva School of Economics and Management, University of Geneva (Switzerland)</span><span class="date">Sep 2023 – Feb 2024</span></div><span class="meta">Strategy, business analytics, marketing, labor economics and econometrics</span></div></li>
+  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Master in Operations Management · University of Chile</span><span class="date">2025 – 2026</span></div><span class="meta">GPA 6.4/7.0</span></div></li>
+  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Industrial Engineering · University of Chile</span><span class="date">2020 – 2026</span></div><span class="meta">GPA 7.0/7.0 | Outstanding Student every year from 2020 to 2025 | Member of the Department of Industrial Engineering Honor Roll 2024</span></div></li>
+  <li><img class="logo" src="{{ '/assets/img/logos/unige.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Academic exchange · Geneva School of Economics and Management, University of Geneva (Switzerland)</span><span class="date">Sep 2023 – Feb 2024</span></div><span class="meta">GPA 5.55/6.0 | One-semester exchange focused on strategy, business analytics, marketing, labor economics and econometrics, which strengthened my analytical rigor and global perspective in a bilingual (English and French) academic environment.</span></div></li>
 </ul>
 
 <figure class="gallery">
@@ -36,12 +36,12 @@ I am now looking to keep growing in supply chain, operations and business transf
 
 ## Tools and skills
 
-- **Modeling and data:** Python, R and SQL; optimization with Gurobi; machine learning techniques.
-- **Management and communication:** Excel, PowerPoint, Power BI, BPMN (Bizagi) and generative AI applied to analysis and productivity.
+- **Programming:** Python, R and SQL; optimization with Gurobi; machine learning techniques.
+- **Tools:** Excel, PowerPoint, Power BI, BPMN (Bizagi) and generative AI applied to analysis and productivity.
 - **Skills:** problem structuring, business cases, mathematical modeling, on-site process mapping, and project and stakeholder management.
 
 ## Languages
 
-Spanish (native), English ([professional working proficiency, B2 TOEFL ITP](https://drive.google.com/drive/folders/18BLgG7R9DQ0MPMeWAS-UYFXGj5eEw26B?usp=sharing)) and French (basic, A2).
+Spanish (native), English ([professional proficiency, B2 TOEFL ITP](https://drive.google.com/drive/folders/18BLgG7R9DQ0MPMeWAS-UYFXGj5eEw26B?usp=sharing)) and French (basic, A2).
 
 {% comment %}[COMPLETAR: Dropbox link to the CV, on stand-by]{% endcomment %}
