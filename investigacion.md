@@ -8,8 +8,8 @@ description: Tesis de magíster sobre estimación bayesiana de inventario en los
 
 ### Estimación y monitoreo bayesiano del inventario disponible bajo registros imperfectos: aplicación a los Programas Alimentarios del Ministerio de Salud de Chile
 
-<p class="meta">Tesis de Magíster en Gestión de Operaciones y memoria de Ingeniería Civil Industrial · Universidad de Chile, 2026<br>
-Profesor guía: Marcelo Olivares Acuña · Comisión: Rafael Epstein Numhauser y Cristian Cofré Sasso</p>
+<p class="meta">Tesis de Magíster en Gestión de Operaciones y memoria de Ingeniería Civil Industrial | Universidad de Chile, 2026<br>
+Profesor guía: Marcelo Olivares Acuña | Comisión: Rafael Epstein Numhauser y Cristian Cofré Sasso</p>
 
 [Ver la tesis en el sitio del Magíster en Gestión de Operaciones](https://www.mgo.uchile.cl/tesis/)
 
@@ -30,13 +30,20 @@ Profesor guía: Marcelo Olivares Acuña · Comisión: Rafael Epstein Numhauser y
 - La frontera entre eficiencia y servicio muestra rendimientos marginales decrecientes: conviene llevar las zonas de baja cobertura a rangos intermedios antes que perseguir niveles cercanos al 100 %.
 - El diagnóstico identificó una oportunidad de mejorar en 3 % el nivel de servicio de la entrega de leche Purita en la Región Metropolitana.
 
+**Cuánto inventario cuesta cada punto de servicio.** La curva muestra el *fill rate* (la proporción de la demanda que se logra atender) que se espera en un establecimiento según cuántos días de inventario mantiene respecto de su nivel habitual. Subir de 90 % a 95 % exige multiplicar la cobertura por 1,77; ganar los tres puntos siguientes, de 95 % a 98 %, exige multiplicarla otra vez por 1,85. Cada punto adicional de servicio cuesta más inventario: por eso conviene priorizar a los establecimientos con baja cobertura antes que perseguir niveles cercanos al 100 %.
+
+<figure class="chart">
+  <img src="{{ '/assets/img/tesis/curva-respuesta-es.svg' | relative_url }}" alt="Gráfico de línea: el fill rate esperado sube rápido de 90 % a 95 % al aumentar los días de inventario y luego se aplana cerca del 100 %. Pasar de 90 % a 95 % requiere 1,77 veces más días de inventario, y pasar de 95 % a 98 %, 1,85 veces más." width="720" height="430" loading="lazy">
+  <figcaption>Curva de respuesta estimada del <em>fill rate</em> ante cambios en los días de inventario, con su intervalo de confianza, para un establecimiento de referencia (un CESFAM de la Región Metropolitana). Adaptado de la Figura 5.20 de la tesis.</figcaption>
+</figure>
+
 **Implicancias.** Fortalecer la gobernanza de datos y la integración de sistemas entre MINSAL y CENABAST, y diseñar políticas de inventario diferenciadas por territorio.
 
 ## Asistencia de investigación
 
 ### Ciencia de datos aplicada a distritos electorales
 
-<p class="meta">Departamento de Ingeniería Industrial, Universidad de Chile · 2023<br>
+<p class="meta">Departamento de Ingeniería Industrial, Universidad de Chile | 2023<br>
 Guiado por el profesor Charles Thraves (Profesor Asistente, Universidad de Chile; Ph.D. in Operations Research, MIT)</p>
 
 Contribuí a un proyecto de ciencia de datos que aplicó técnicas de *deep learning* para estudiar fenómenos de manipulación de distritos electorales, identificando patrones y distribuciones de votación en las comunas de Chile.

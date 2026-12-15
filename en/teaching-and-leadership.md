@@ -27,7 +27,7 @@ In these courses, students carry out projects with real organizations. As a tuto
 
 ## Leadership
 
-<div class="entry-logo"><img class="logo" src="{{ '/assets/img/logos/bcc.png' | relative_url }}" alt="" width="36" height="36"><div><h3 id="beauchef-consulting-club">Beauchef Consulting Club</h3><p class="meta">Co-founder and Director (2025–2026) · External Director (2026–present)</p></div></div>
+<div class="entry-logo"><img class="logo" src="{{ '/assets/img/logos/bcc.png' | relative_url }}" alt="" width="36" height="36"><div><h3 id="beauchef-consulting-club">Beauchef Consulting Club</h3><p class="meta">Co-founder and Director (2025–2026) | External Director (2026–present)</p></div></div>
 
 I co-founded and led a consulting club of more than 30 students. I supervised three pro bono consulting projects and built relationships with leading consulting firms. In 2025 we placed second in the BCG Case Competition.
 
@@ -35,6 +35,6 @@ The club online: [LinkedIn](https://www.linkedin.com/company/beauchef-consulting
 
 ### Team lead in an academic consulting project
 
-<p class="meta">Department of Industrial Engineering, University of Chile · 2024</p>
+<p class="meta">Department of Industrial Engineering, University of Chile | 2024</p>
 
 I led a team of three in diagnosing absenteeism and productivity at a fast food chain. Details are in [Projects]({{ '/en/projects/' | relative_url }}).

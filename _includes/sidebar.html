@@ -11,7 +11,7 @@
     <li>{% include icon.html name="mail" %}<a href="mailto:{{ site.author.email }}">Email</a></li>
     <li>{% include icon.html name="linkedin" %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" rel="me">LinkedIn</a></li>
     {%- if site.author.cv_url and site.author.cv_url != "" %}
-    <li>{% include icon.html name="file" %}<a href="{{ site.author.cv_url }}" rel="noopener">CV</a></li>
+    <li>{% include icon.html name="file" %}<a href="{{ site.author.cv_url }}" target="_blank" rel="noopener">{{ site.data.i18n[page.lang].view_cv }}</a></li>
     {%- endif %}
   </ul>
 </aside>

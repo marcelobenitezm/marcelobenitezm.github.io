@@ -7,7 +7,7 @@ description: Proyectos de consultoría y académicos en logística, transporte, 
 ---
 <article class="card">
   <h2>Rediseño de una red de transporte de cosecha</h2>
-  <p class="meta">Sector acuícola · Consultoría</p>
+  <p class="meta">Sector acuícola | Consultoría</p>
   <dl>
     <dt>Desafío</dt>
     <dd>Rediseñar la red de transporte de cosecha de un productor de salmón.</dd>
@@ -20,7 +20,7 @@ description: Proyectos de consultoría y académicos en logística, transporte, 
 
 <article class="card">
   <h2>Hoja de ruta de logística interna</h2>
-  <p class="meta">Sector acuícola · Consultoría</p>
+  <p class="meta">Sector acuícola | Consultoría</p>
   <dl>
     <dt>Desafío</dt>
     <dd>Ordenar las prioridades de mejora de la logística interna de una empresa salmonera.</dd>
@@ -33,7 +33,7 @@ description: Proyectos de consultoría y académicos en logística, transporte, 
 
 <article class="card">
   <h2>Diagnóstico estratégico</h2>
-  <p class="meta">Sector construcción · Consultoría</p>
+  <p class="meta">Sector construcción | Consultoría</p>
   <dl>
     <dt>Desafío</dt>
     <dd>Definir las prioridades de crecimiento de una constructora de oficinas.</dd>
@@ -46,7 +46,7 @@ description: Proyectos de consultoría y académicos en logística, transporte, 
 
 <article class="card">
   <h2>Ausentismo y productividad</h2>
-  <p class="meta">Sector comida rápida · Proyecto de consultoría académica · Líder de equipo</p>
+  <p class="meta">Sector comida rápida | Proyecto de consultoría académica | Líder de equipo</p>
   <dl>
     <dt>Desafío</dt>
     <dd>Diagnosticar el ausentismo y la productividad de una cadena de comida rápida con presencia nacional.</dd>
@@ -59,7 +59,7 @@ description: Proyectos de consultoría y académicos en logística, transporte, 
 
 <article class="card">
   <h2>Plan de transporte de pasajeros</h2>
-  <p class="meta">Sector minero · Consultoría</p>
+  <p class="meta">Sector minero | Consultoría</p>
   <dl>
     <dt>Desafío</dt>
     <dd>Diseñar y evaluar un plan de transporte de pasajeros para una empresa minera.</dd>

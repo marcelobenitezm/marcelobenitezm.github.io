@@ -7,7 +7,7 @@ description: Consulting and academic projects in logistics, transportation, stra
 ---
 <article class="card">
   <h2>Redesign of a harvest transportation network</h2>
-  <p class="meta">Aquaculture · Consulting</p>
+  <p class="meta">Aquaculture | Consulting</p>
   <dl>
     <dt>Challenge</dt>
     <dd>Redesign the harvest transportation network of a salmon producer.</dd>
@@ -20,7 +20,7 @@ description: Consulting and academic projects in logistics, transportation, stra
 
 <article class="card">
   <h2>Internal logistics roadmap</h2>
-  <p class="meta">Aquaculture · Consulting</p>
+  <p class="meta">Aquaculture | Consulting</p>
   <dl>
     <dt>Challenge</dt>
     <dd>Set improvement priorities for the internal logistics of a salmon farming company.</dd>
@@ -33,7 +33,7 @@ description: Consulting and academic projects in logistics, transportation, stra
 
 <article class="card">
   <h2>Strategic diagnosis</h2>
-  <p class="meta">Construction · Consulting</p>
+  <p class="meta">Construction | Consulting</p>
   <dl>
     <dt>Challenge</dt>
     <dd>Define the growth priorities of an office construction company.</dd>
@@ -46,7 +46,7 @@ description: Consulting and academic projects in logistics, transportation, stra
 
 <article class="card">
   <h2>Absenteeism and productivity</h2>
-  <p class="meta">Fast food · Academic consulting project · Team lead</p>
+  <p class="meta">Fast food | Academic consulting project | Team lead</p>
   <dl>
     <dt>Challenge</dt>
     <dd>Diagnose absenteeism and productivity in a nationwide fast food chain.</dd>
@@ -59,7 +59,7 @@ description: Consulting and academic projects in logistics, transportation, stra
 
 <article class="card">
   <h2>Passenger transportation plan</h2>
-  <p class="meta">Mining · Consulting</p>
+  <p class="meta">Mining | Consulting</p>
   <dl>
     <dt>Challenge</dt>
     <dd>Design and evaluate a passenger transportation plan for a mining company.</dd>

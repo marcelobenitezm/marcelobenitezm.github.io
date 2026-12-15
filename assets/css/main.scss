@@ -380,6 +380,7 @@ a {
   margin-top: 0;
   filter: grayscale(1);
 }
+.logo-tall { transform: scale(1.2); } // el escudo es angosto: se agranda levemente
 .entry-logo {
   display: flex;
   gap: .875rem;
@@ -433,4 +434,21 @@ a {
 @media (min-width: 62rem) {
   .pillars { grid-template-columns: repeat(3, 1fr); }
   .pillars .card { margin: 0; }
+}
+
+// Gráfico de la tesis
+.chart {
+  margin: 1.25rem 0 1.75rem;
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid $line;
+    border-radius: 6px;
+  }
+  figcaption {
+    margin-top: .5rem;
+    font-size: .9rem;
+    color: $muted;
+  }
 }

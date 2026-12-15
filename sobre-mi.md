@@ -22,8 +22,8 @@ Hoy busco seguir creciendo en supply chain, operaciones y transformación de neg
 ## Formación
 
 <ul class="timeline with-logos">
-  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Magíster en Gestión de Operaciones | Universidad de Chile</span><span class="date">2025 – 2026</span></div><span class="meta">Promedio 6,4/7,0 | Beca de excelencia académica otorgada por el Comité Académico del MGO</span></div></li>
-  <li><img class="logo" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Ingeniería Civil Industrial | Universidad de Chile</span><span class="date">2020 – 2026</span></div><span class="meta">Promedio 7,0/7,0 | Alumno Destacado de forma consecutiva entre 2020 y 2025 | Miembro del Cuadro de Honor 2024 del Departamento de Ingeniería Industrial</span></div></li>
+  <li><img class="logo logo-tall" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Magíster en Gestión de Operaciones | Universidad de Chile</span><span class="date">2025–2026</span></div><span class="meta">Promedio 6,4/7,0 | Beca de excelencia académica otorgada por el Comité Académico del Magíster</span></div></li>
+  <li><img class="logo logo-tall" src="{{ '/assets/img/logos/uchile.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Ingeniería Civil Industrial | Universidad de Chile</span><span class="date">2020–2026</span></div><span class="meta">Promedio 7,0/7,0 | Alumno Destacado de forma consecutiva entre 2020 y 2025 | Miembro del Cuadro de Honor 2024 del Departamento de Ingeniería Industrial</span></div></li>
   <li><img class="logo" src="{{ '/assets/img/logos/unige.png' | relative_url }}" alt="" width="36" height="36"><div class="entry"><div class="entry-head"><span class="role">Intercambio académico | Geneva School of Economics and Management, Universidad de Ginebra (Suiza)</span><span class="date">sept. 2023 – feb. 2024</span></div><span class="meta">Promedio 5,55/6,0 | Semestre de intercambio enfocado en estrategia, business analytics, marketing, economía laboral y econometría, que fortaleció mi rigor analítico y mi perspectiva global en un entorno académico bilingüe (inglés y francés).</span></div></li>
 </ul>
 
@@ -36,7 +36,7 @@ Hoy busco seguir creciendo en supply chain, operaciones y transformación de neg
 
 ## Herramientas y competencias
 
-- **Programación:** Python, R y SQL; optimización con Gurobi; técnicas de machine learning.
+- **Programación y modelamiento:** Python, R y SQL; optimización con Gurobi; técnicas de machine learning.
 - **Herramientas:** Excel, PowerPoint, Power BI, BPMN (Bizagi) e IA generativa aplicada a análisis y productividad.
 - **Competencias:** estructuración de problemas, casos de negocio, modelamiento matemático, levantamiento de procesos en terreno, y gestión de proyectos y stakeholders.
 

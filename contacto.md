@@ -9,3 +9,6 @@ Estoy abierto a conversar sobre oportunidades en consultoría, roles corporativo
 - **Correo:** [{{ site.author.email }}](mailto:{{ site.author.email }})
 - **LinkedIn:** [linkedin.com/in/{{ site.author.linkedin }}](https://www.linkedin.com/in/{{ site.author.linkedin }}/)
 - **Ubicación:** Santiago, Chile
+{% if site.author.cv_url and site.author.cv_url != "" %}
+- **CV:** <a href="{{ site.author.cv_url }}" target="_blank" rel="noopener">Ver en PDF</a>
+{% endif %}
