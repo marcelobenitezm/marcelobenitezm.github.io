@@ -33,7 +33,7 @@ Advisor: Marcelo Olivares Acuña | Committee: Rafael Epstein Numhauser and Crist
 **How much inventory each point of service costs.** The curve shows the fill rate (the share of demand that is actually served) expected at a facility depending on how many days of inventory it holds relative to its usual level. Raising it from 90% to 95% requires multiplying coverage by 1.77; gaining the next three points, from 95% to 98%, requires multiplying it again by 1.85. Each additional point of service costs more inventory, which is why it pays to prioritize low-coverage facilities rather than chase levels close to 100%.
 
 <figure class="chart">
-  <img src="{{ '/assets/img/tesis/curva-respuesta-en.svg' | relative_url }}" alt="Line chart: expected fill rate rises quickly from 90% to 95% as days of inventory increase, then flattens near 100%. Going from 90% to 95% requires 1.77 times more days of inventory, and going from 95% to 98% requires 1.85 times more." width="720" height="430" loading="lazy">
+  <a href="{{ '/assets/img/tesis/curva-respuesta-en.svg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/tesis/curva-respuesta-en.svg' | relative_url }}" alt="Line chart: expected fill rate rises quickly from 90% to 95% as days of inventory increase, then flattens near 100%. Going from 90% to 95% requires 1.77 times more days of inventory, and going from 95% to 98% requires 1.85 times more." width="720" height="430" loading="lazy"></a>
   <figcaption>Estimated response curve of fill rate to changes in days of inventory, with its confidence interval, for a reference facility (a primary care center in the Santiago Metropolitan Region). Adapted from Figure 5.20 of the thesis.</figcaption>
 </figure>
 
