@@ -1,7 +1,10 @@
 {%- comment -%}
   GoatCounter: cuenta visitas sin cookies ni datos personales.
   Solo se activa si hay código en _config.yml y en el sitio publicado (no en pruebas locales).
+  Versión fija + integrity (SRI): si el archivo del servidor cambia, el navegador no lo ejecuta.
+  Para actualizar: cambiar la versión y recalcular el hash
+  (curl -s https://gc.zgo.at/count.vN.js | openssl dgst -sha384 -binary | openssl base64 -A).
 {%- endcomment -%}
 {%- if site.goatcounter and site.goatcounter != "" and jekyll.environment == "production" %}
-  <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js" crossorigin="anonymous" integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+"></script>
 {%- endif %}

@@ -16,7 +16,7 @@ description: Industrial Engineer and Master in Operations Management (University
     </ul>
     <div class="actions">
       <a class="button" href="{{ '/en/contact/' | relative_url }}">Contact</a>
-      <a class="button secondary" href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+      <a class="button secondary" href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" rel="me">LinkedIn</a>
       {% include cv-button.html %}
     </div>
   </div>

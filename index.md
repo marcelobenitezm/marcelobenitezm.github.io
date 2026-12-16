@@ -16,7 +16,7 @@ description: Ingeniero Civil Industrial y Magíster en Gestión de Operaciones (
     </ul>
     <div class="actions">
       <a class="button" href="{{ '/contacto/' | relative_url }}">Contacto</a>
-      <a class="button secondary" href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+      <a class="button secondary" href="https://www.linkedin.com/in/{{ site.author.linkedin }}/" rel="me">LinkedIn</a>
       {% include cv-button.html %}
     </div>
   </div>
