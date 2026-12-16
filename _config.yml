@@ -21,6 +21,11 @@ author:
 # p. ej. "marcelobenitezm" para https://marcelobenitezm.goatcounter.com. Vacío = desactivada.
 goatcounter: "marcelobenitezm"
 
+# Verificación de propiedad en Google Search Console (jekyll-seo-tag genera la etiqueta <meta>).
+# Es pública por diseño; borrarla deshace la verificación.
+webmaster_verifications:
+  google: "fEkBRpbGoIFusfMaqCabIL3wBqqFNEXILwCkvFiV7Uo"
+
 markdown: kramdown
 kramdown:
   input: GFM
