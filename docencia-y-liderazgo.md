@@ -10,7 +10,10 @@ description: Experiencia docente y de liderazgo estudiantil de Marcelo Benítez 
 
 <p class="meta">Facultad de Economía y Negocios, Universidad de Chile | a partir de mar. 2027</p>
 
-Curso de pregrado Operations Management (ENOPE415). Enseño a analizar críticamente cómo operan las empresas y organizaciones, y a usar modelos de procesos, inventario, calidad y cadena de suministro para tomar mejores decisiones, a partir de casos y simulaciones.
+Curso de pregrado Operations Management (ENOPE415).
+{% comment %} Oculto hasta confirmar el cargo (recordatorio 2027-03-01):
+Enseño a analizar críticamente cómo operan las empresas y organizaciones, y a usar modelos de procesos, inventario, calidad y cadena de suministro para tomar mejores decisiones, a partir de casos y simulaciones.
+{% endcomment %}
 
 ### Ayudante docente y tutor de proyectos
 
