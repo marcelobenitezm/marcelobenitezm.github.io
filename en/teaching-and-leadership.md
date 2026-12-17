@@ -8,7 +8,7 @@ description: Teaching and student leadership experience of Marcelo Benítez Már
 
 ### Part-time Lecturer
 
-<p class="meta">Faculty of Economics and Business, University of Chile | From Mar 2027</p>
+<p class="meta">Faculty of Economics and Business, University of Chile | Starting Mar 2027</p>
 
 Undergraduate Operations Management course (ENOPE415). I teach students to think critically about how firms and organizations operate, and to use models of processes, inventory, quality and supply chains to make better decisions, through case discussions and simulations.
 

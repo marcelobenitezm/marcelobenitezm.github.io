@@ -13,7 +13,7 @@ I am now looking to keep growing in supply chain, operations and business transf
 ## Experience
 
 <ul class="timeline">
-  <li><div class="entry"><div class="entry-head"><span class="role">Part-time Lecturer | Faculty of Economics and Business, University of Chile</span><span class="date">From Mar 2027</span></div><span class="meta">Santiago</span></div></li>
+  <li><div class="entry"><div class="entry-head"><span class="role">Part-time Lecturer | Faculty of Economics and Business, University of Chile</span><span class="date">Starting Mar 2027</span></div><span class="meta">Santiago</span></div></li>
   <li><div class="entry"><div class="entry-head"><span class="role">Consulting Analyst | The Optimal Partner</span><span class="date">May 2026 – Nov 2026</span></div><span class="meta">Santiago</span></div></li>
   <li><div class="entry"><div class="entry-head"><span class="role">Intern, Consulting Analyst | CIS Consultores</span><span class="date">Jul 2025 – Oct 2025</span></div><span class="meta">Santiago</span></div></li>
   <li><div class="entry"><div class="entry-head"><span class="role">Research Assistant | Department of Industrial Engineering, University of Chile</span><span class="date">Mar 2023 – Sep 2023</span></div><span class="meta">Santiago</span></div></li>

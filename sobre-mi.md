@@ -13,7 +13,7 @@ Hoy busco seguir creciendo en supply chain, operaciones y transformación de neg
 ## Trayectoria
 
 <ul class="timeline">
-  <li><div class="entry"><div class="entry-head"><span class="role">Profesor part-time | Facultad de Economía y Negocios, Universidad de Chile</span><span class="date">desde mar. 2027</span></div><span class="meta">Santiago</span></div></li>
+  <li><div class="entry"><div class="entry-head"><span class="role">Profesor part-time | Facultad de Economía y Negocios, Universidad de Chile</span><span class="date">a partir de mar. 2027</span></div><span class="meta">Santiago</span></div></li>
   <li><div class="entry"><div class="entry-head"><span class="role">Consultor Analista | The Optimal Partner</span><span class="date">may. 2026 – nov. 2026</span></div><span class="meta">Santiago</span></div></li>
   <li><div class="entry"><div class="entry-head"><span class="role">Práctica profesional, Consultor Analista | CIS Consultores</span><span class="date">jul. 2025 – oct. 2025</span></div><span class="meta">Santiago</span></div></li>
   <li><div class="entry"><div class="entry-head"><span class="role">Asistente de investigación | Departamento de Ingeniería Industrial, Universidad de Chile</span><span class="date">mar. 2023 – sept. 2023</span></div><span class="meta">Santiago</span></div></li>
