@@ -6,24 +6,19 @@ description: Experiencia docente y de liderazgo estudiantil de Marcelo Benítez 
 ---
 ## Docencia
 
-**Premio Ayudante Docente Destacado 2025**, Universidad de Chile ([ver noticia del Departamento de Ingeniería Industrial](https://www.dii.uchile.cl/2026/11/06/premiacion-docente-dii-una-comunidad-que-ensena-acompana-y-transforma/)).
+### Profesor part-time
 
-### Ayudante
+<p class="meta">Facultad de Economía y Negocios, Universidad de Chile | mar. 2027 – actualidad</p>
 
-<p class="meta">Universidad de Chile | 2024–2025</p>
+Curso de pregrado Operations Management (ENOPE415). Enseño a analizar críticamente cómo operan las empresas y organizaciones, y a usar modelos de procesos, inventario, calidad y cadena de suministro para tomar mejores decisiones, a partir de casos y simulaciones.
 
-- Probabilidades
-- Modelamiento y Optimización
-- Macroeconomía
+### Ayudante docente y tutor de proyectos
 
-### Tutor de proyectos
+<p class="meta">Departamento de Ingeniería Industrial, Universidad de Chile | 2024–2025</p>
 
-<p class="meta">Universidad de Chile | 2025</p>
-
-En estos cursos los estudiantes desarrollan proyectos con organizaciones reales. Como tutor, supervisaba y evaluaba esos proyectos.
-
-- Comportamiento Organizacional
-- Dirección Estratégica
+- **Premio Ayudante Docente Destacado 2025** ([ver noticia del Departamento de Ingeniería Industrial](https://www.dii.uchile.cl/2026/11/06/premiacion-docente-dii-una-comunidad-que-ensena-acompana-y-transforma/))
+- **Ayudante:** Probabilidades | Modelamiento y Optimización | Macroeconomía
+- **Tutor de proyectos con organizaciones reales:** Dirección Estratégica | Comportamiento Organizacional
 
 ## Liderazgo
 

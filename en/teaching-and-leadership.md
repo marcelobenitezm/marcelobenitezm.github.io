@@ -6,24 +6,19 @@ description: Teaching and student leadership experience of Marcelo Benítez Már
 ---
 ## Teaching
 
-**Outstanding Teaching Assistant Award 2025**, University of Chile ([see the Department of Industrial Engineering news story](https://www.dii.uchile.cl/2026/11/06/premiacion-docente-dii-una-comunidad-que-ensena-acompana-y-transforma/), in Spanish).
+### Part-time Lecturer
 
-### Teaching assistant
+<p class="meta">Faculty of Economics and Business, University of Chile | Mar 2027 – present</p>
 
-<p class="meta">University of Chile | 2024–2025</p>
+Undergraduate Operations Management course (ENOPE415). I teach students to think critically about how firms and organizations operate, and to use models of processes, inventory, quality and supply chains to make better decisions, through case discussions and simulations.
 
-- Probability
-- Modeling and Optimization
-- Macroeconomics
+### Teaching assistant and project tutor
 
-### Project tutor
+<p class="meta">Department of Industrial Engineering, University of Chile | 2024–2025</p>
 
-<p class="meta">University of Chile | 2025</p>
-
-In these courses, students carry out projects with real organizations. As a tutor, I supervised and assessed those projects.
-
-- Organizational Behavior
-- Strategic Management
+- **Outstanding Teaching Assistant Award 2025** ([see the Department's news story](https://www.dii.uchile.cl/2026/11/06/premiacion-docente-dii-una-comunidad-que-ensena-acompana-y-transforma/), in Spanish)
+- **Teaching assistant:** Probability | Modeling and Optimization | Macroeconomics
+- **Project tutor with real organizations:** Strategic Management | Organizational Behavior
 
 ## Leadership
 
