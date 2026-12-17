@@ -10,10 +10,12 @@ description: Teaching and student leadership experience of Marcelo Benítez Már
 
 <p class="meta">Faculty of Economics and Business, University of Chile | Starting Mar 2027</p>
 
-Undergraduate Operations Management course (ENOPE415).
-{% comment %} Oculto hasta confirmar el cargo (recordatorio 2027-03-01):
-I teach students to think critically about how firms and organizations operate, and to use models of processes, inventory, quality and supply chains to make better decisions, through case discussions and simulations.
-{% endcomment %}
+Undergraduate courses:
+
+- Operations Management{% comment %} Oculto hasta confirmar (recordatorio 2027-03-01): course code ENOPE415 {% endcomment %}
+  {% comment %} Oculto hasta confirmar (recordatorio 2027-03-01): I teach students to think critically about how firms and organizations operate, and to use models of processes, inventory, quality and supply chains to make better decisions, through case discussions and simulations. {% endcomment %}
+- Statistics III{% comment %} Oculto hasta confirmar (recordatorio 2027-03-01): course code [COMPLETAR] {% endcomment %}
+  {% comment %} Oculto hasta confirmar (recordatorio 2027-03-01): Undergraduate applied analytics course. I teach students to move from data to decisions: describing and modeling data, forecasting with regression, time series and machine learning, testing causality with experiments and A/B tests, and supporting decisions under uncertainty with simulation, through business cases and an integrative group project. {% endcomment %}
 
 ### Teaching assistant and project tutor
 
