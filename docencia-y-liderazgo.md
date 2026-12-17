@@ -27,7 +27,9 @@ Cursos de pregrado:
 
 <div class="entry-logo"><img class="logo" src="{{ '/assets/img/logos/bcc.png' | relative_url }}" alt="" width="36" height="36"><div><h3 id="beauchef-consulting-club">Beauchef Consulting Club</h3><p class="meta">Cofundador y Director (2025–2026) | Director Externo (2026–actualidad)</p></div></div>
 
-Cofundé y lideré un club de consultoría de más de 30 estudiantes. Supervisé tres proyectos de consultoría pro bono y construí relaciones con firmas de consultoría líderes. En 2025 obtuvimos el segundo lugar en la BCG Case Competition.
+Cofundé y lideré Beauchef Consulting Club, una iniciativa estudiantil de la Facultad de Ciencias Físicas y Matemáticas (FCFM) de la Universidad de Chile. Su misión es acercar, formar y conectar a los estudiantes de la FCFM con la consultoría estratégica mediante proyectos pro bono con impacto real. Definí la estrategia, las líneas de acción y la estructura organizacional del club; entrevisté y recluté a más de 30 estudiantes de distintas especialidades. Supervisé tres de esos proyectos y construí relaciones con firmas de consultoría líderes.
+
+En 2025 integré el equipo del club que obtuvo el segundo lugar en BCG Case Competition Chile ([ver publicación](https://www.linkedin.com/posts/merecido-segundo-lugar-para-nuestro-club-ugcPost-7335085454360272896-cOzE/)). En junio de 2026, bajo mi dirección, dos equipos del club obtuvieron el primer y el segundo lugar en un Case Competition interuniversitario coorganizado por FEN Consulting Club y McKinsey & Company ([ver publicación](https://www.linkedin.com/posts/fen-consulting-club_casecompetition-talentojoven-consultoraeda-activity-7469177825300738048-uAcm/)).
 
 Club en redes: [LinkedIn](https://www.linkedin.com/company/beauchef-consulting-club/) · [Instagram](https://www.instagram.com/beauchefconsultingclub/) · [Linktree](https://linktr.ee/beauchefconsulting)
 
