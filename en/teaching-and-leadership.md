@@ -26,7 +26,7 @@ Undergraduate Operations Management course (ENOPE415). I teach students to think
 
 I co-founded and led a consulting club of more than 30 students. I supervised three pro bono consulting projects and built relationships with leading consulting firms. In 2025 we placed second in the BCG Case Competition.
 
-The club online: [LinkedIn](https://www.linkedin.com/company/beauchef-consulting-club/) · [Instagram](https://www.instagram.com/beauchefconsultingclub/)
+The club online: [LinkedIn](https://www.linkedin.com/company/beauchef-consulting-club/) · [Instagram](https://www.instagram.com/beauchefconsultingclub/) · [Linktree](https://linktr.ee/beauchefconsulting)
 
 ### Team lead in an academic consulting project
 

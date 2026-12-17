@@ -26,7 +26,7 @@ Curso de pregrado Operations Management (ENOPE415). Enseño a analizar críticam
 
 Cofundé y lideré un club de consultoría de más de 30 estudiantes. Supervisé tres proyectos de consultoría pro bono y construí relaciones con firmas de consultoría líderes. En 2025 obtuvimos el segundo lugar en la BCG Case Competition.
 
-Club en redes: [LinkedIn](https://www.linkedin.com/company/beauchef-consulting-club/) · [Instagram](https://www.instagram.com/beauchefconsultingclub/)
+Club en redes: [LinkedIn](https://www.linkedin.com/company/beauchef-consulting-club/) · [Instagram](https://www.instagram.com/beauchefconsultingclub/) · [Linktree](https://linktr.ee/beauchefconsulting)
 
 ### Líder de equipo en un proyecto de consultoría académica
 
