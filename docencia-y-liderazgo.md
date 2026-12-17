@@ -17,8 +17,8 @@ Curso de pregrado Operations Management (ENOPE415). Enseño a analizar críticam
 <p class="meta">Departamento de Ingeniería Industrial, Universidad de Chile | 2024–2025</p>
 
 - **Premio Ayudante Docente Destacado 2025** ([ver noticia del Departamento de Ingeniería Industrial](https://www.dii.uchile.cl/2026/11/06/premiacion-docente-dii-una-comunidad-que-ensena-acompana-y-transforma/))
-- **Ayudante:** Probabilidades | Modelamiento y Optimización | Macroeconomía
-- **Tutor de proyectos con organizaciones reales:** Dirección Estratégica | Comportamiento Organizacional
+- **Ayudante:** Probabilidades \| Modelamiento y Optimización \| Macroeconomía
+- **Tutor de proyectos con organizaciones reales:** Dirección Estratégica \| Comportamiento Organizacional
 
 ## Liderazgo
 

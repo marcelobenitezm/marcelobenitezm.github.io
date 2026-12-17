@@ -17,8 +17,8 @@ Undergraduate Operations Management course (ENOPE415). I teach students to think
 <p class="meta">Department of Industrial Engineering, University of Chile | 2024–2025</p>
 
 - **Outstanding Teaching Assistant Award 2025** ([see the Department's news story](https://www.dii.uchile.cl/2026/11/06/premiacion-docente-dii-una-comunidad-que-ensena-acompana-y-transforma/), in Spanish)
-- **Teaching assistant:** Probability | Modeling and Optimization | Macroeconomics
-- **Project tutor with real organizations:** Strategic Management | Organizational Behavior
+- **Teaching assistant:** Probability \| Modeling and Optimization \| Macroeconomics
+- **Project tutor with real organizations:** Strategic Management \| Organizational Behavior
 
 ## Leadership
 
